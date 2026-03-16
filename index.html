@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bus Passenger Counter</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background-color: #f0f0f0;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 36px;
+    }
+
+    #count {
+      font-size: 120px;
+      font-weight: bold;
+      margin: 20px;
+    }
+
+    button {
+      font-size: 60px;
+      width: 150px;
+      height: 150px;
+      margin: 10px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    #addBtn {
+      background-color: green;
+      color: white;
+    }
+
+    #removeBtn {
+      background-color: red;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🚌 Bus Passenger Counter</h1>
+
+  <div id="count">0</div>
+  <p>passengers on board</p>
+
+  <br>
+
+  <button id="removeBtn" onclick="removePassenger()">−</button>
+  <button id="addBtn" onclick="addPassenger()">+</button>
+
+  <script>
+    var passengers = 0;
+
+    function addPassenger() {
+      passengers = passengers + 1;
+      document.getElementById("count").innerText = passengers;
+    }
+
+    function removePassenger() {
+      if (passengers > 0) {
+        passengers = passengers - 1;
+        document.getElementById("count").innerText = passengers;
+      }
+    }
+  </script>
+
+</body>
+</html>
